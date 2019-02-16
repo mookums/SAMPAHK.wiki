@@ -1,1 +1,1 @@
-Welcome to the SAMPUDF-RM-for-AutoHotKey wiki!
+## _**SAMPUDF-RM-for-AutoHotKey Dictionary and Documentation!**_
