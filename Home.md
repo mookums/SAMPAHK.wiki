@@ -1,4 +1,4 @@
-## _**SAMPUDF-RM-for-AutoHotKey Dictionary and Documentation!**_
+## _**SAMPAHK Dictionary and Documentation!**_
 
 ### Credits:
 _Lead Developer/Project Manager: mistermuki_
